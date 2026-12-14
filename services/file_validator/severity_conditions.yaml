@@ -1,0 +1,16 @@
+# Draft POC mapping; conditions are evaluated top to bottom, first match wins.
+# Operations must approve these conditions before production use.
+conditions:
+  - severity: Critical
+    failed_level: 1
+  - severity: High
+    failed_level: 2
+  - severity: High
+    failed_level: 3
+    document_type: policy_document
+  - severity: High
+    failed_level: 4
+  - severity: Medium
+    failed_level: 3
+  - severity: Low
+    review_required: true

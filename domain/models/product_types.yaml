@@ -1,0 +1,4 @@
+﻿# Product type mapping placeholder
+product_types:
+  - code: default
+    name: General
